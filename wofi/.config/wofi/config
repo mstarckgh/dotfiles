@@ -1,0 +1,10 @@
+style=/home/matthias/.cache/wal/colors-wofi.css
+width=500
+height=350
+location=center
+show=run
+prompt=
+term=foot
+hide_scroll=true
+image_size=0
+columns=1
